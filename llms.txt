@@ -12,7 +12,6 @@
 - Plumber
 
 ## Guides
-- [Local Water Heater Repair San Jose Homeowners Can Call For](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/local-water-heater-repair-san-jose/): Local water heater repair San Jose homeowners can arrange with same-day service and a free estimate from a nearby plumbing team.
 - [A Homeowner’s Guide to water heater repair san jose](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/water-heater-repair-san-jose/): water heater repair san jose for help with conventional and tankless units in San Jose, CA.
 - [Water Heater Replacement in San Jose](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/water-heater-replacement-san-jose/): If you are looking for water heater replacement in San Jose, the right job starts with checking your current system, fuel and venting, and the space available
 - [Same Day Water Heater Replacement in San Jose](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/same-day-water-heater-replacement-san-jose/): If you are asking about same day water heater replacement in san jose, it may be possible when the right unit is available and the installation can be complet
@@ -28,6 +27,7 @@
 - [Who Is Best Plumber in San Jose for Burst Pipes?](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/who-is-best-plumber-in-san-jose-for-burst-pipes/): If you are asking, "who is best plumber in san jose for burst pipes?" the right choice depends on your situation and the repair you need.
 - [Tankless Water Heater Repair in San Jose for Homes](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/tankless-water-heater-repair-in-san-jose-for-homes/): If you're looking for tankless water heater repair in San Jose for homes, start with a plumber who can diagnose the unit before recommending parts or
 - [Can I Book Plumber in San Jose for No Hot Water?](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/can-i-book-plumber-in-san-jose-for-no-hot-water/): If you're asking, "can i book plumber in san jose for no hot water?" A plumber can assess a no-hot-water problem and recommend a repair.
+- [Local Water Heater Repair San Jose Homeowners Can Call For](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/local-water-heater-repair-san-jose/): Local water heater repair San Jose homeowners can arrange with same-day service and a free estimate from a nearby plumbing team.
 - [Planning for water heater repair in san jose](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/water-heater-repair-in-san-jose/): water heater repair in san jose for practical help with home or commercial water heaters in San Jose, CA.
 - [Best Water Heater Repair San Jose Homeowners Can Choose](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/best-water-heater-repair-san-jose/): Find the best water heater repair San Jose service for clear guidance and local help from Efficient Water Heaters Inc.
 - [Water Heater Repair Near Me in San Jose](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/water-heater-repair-near-me/): Need water heater repair near me? Get local service and a free estimate from Efficient Water Heaters Inc in San Jose.
@@ -54,4 +54,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/efficient-water-heaters-inc-san-jose/news/rss.xml)
-- [Main resource site](https://efficient-water-heaters-san-jose.localbusinesses1.chatgpt.site)
+- [Main resource site](https://efficient-water-heaters-san-jose.localwebsites.chatgpt.site)
